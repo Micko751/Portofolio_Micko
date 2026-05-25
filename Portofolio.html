@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav>
+        <h2 class="logo">My Portofolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#certificate">Sertifikat</a></li>
+            <li><a href="#skills">Skill</a></li>
+            <li><a href="#projects">Project</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-glow"></div>
+
+        <div class="hero-text">
+            <h1>
+                Halo, Saya <span>Micko</span>
+            </h1>
+            <p>
+                Web Developer | Cyber Security Enthusiast | IT Support
+            </p>
+            <a href="#projects" class="btn">
+                Lihat Project
+            </a>
+        </div>
+    </section>
+    <!-- ABOUT -->
+    
+    <section id="about">
+        <h2 class="title">Tentang Saya</h2>
+        <div class="about">
+            <img src="image.png"
+                alt="Foto Profile"
+                class="foto-profile">
+            <div class="about-text">
+                <p>
+                    Saya adalah seorang pelajar yang sedang belajar
+                    web development. Saya suka membuat website
+                    menggunakan HTML, CSS, JavaScript,
+                    dan backend seperti PHP maupun Golang.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- CERTIFICATE -->
+    <section id="certificate">
+        <h2 class="title">Sertifikat Saya</h2>
+        <div class="certificate-container">
+            <img src="img/Screenshot 2026-05-09 140540.png"
+                alt="Sertifikat"
+                class="sertifikat"
+                onclick="openImage(this.src)">
+            <img src="img/Screenshot 2026-05-09 140518.png"
+                alt="Sertifikat"
+                class="sertifikat"
+                onclick="openImage(this.src)">
+            <img src="img/Screenshot 2026-05-09 140454.png"
+                alt="Sertifikat"
+                class="sertifikat"
+                onclick="openImage(this.src)">
+            <img src="img/Screenshot 2026-05-09 140343.png"
+                alt="Sertifikat"
+                class="sertifikat"
+                onclick="openImage(this.src)">
+            <img src="img/Screenshot 2026-05-09 140307.png"
+                alt="Sertifikat"
+                class="sertifikat"
+                onclick="openImage(this.src)">
+            <img src="img/Screenshot 2026-05-09 140224.png"
+                alt="Sertifikat"
+                class="sertifikat"
+                onclick="openImage(this.src)">
+            <img src="img/Sertifikat-Pancawaluya-Penus28.jpg"
+                alt="Sertifikat"
+                class="sertifikat"
+                onclick="openImage(this.src)">
+            <img src="img/E_Sertifikat_KKA_9.jpg.jpeg"
+                alt="Sertifikat"
+                class="sertifikat"
+                onclick="openImage(this.src)">
+        </div>
+    </section>
+    <!-- IMAGE VIEWER -->
+<div class="image-viewer" id="imageViewer">
+    <span class="close-btn" onclick="closeImage()">
+        &times;
+    </span>
+    <img id="viewerImg">
+</div>
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2 class="title">Skill</h2>
+        <div class="skills">
+            <div class="card">
+                <h3>HTML</h3>
+                <p>
+                    Membuat struktur website.
+                </p>
+            </div>
+            <div class="card">
+                <h3>CSS</h3>
+                <p>
+                    Mendesain tampilan website.
+                </p>
+            </div>
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>
+                    Membuat website interaktif.
+                </p>
+            </div>
+            <div class="card">
+                <h3>PHP</h3>
+                <p>
+                    Membuat backend website.
+                </p>
+            </div>
+            <div class="card">
+                <h3>Python</h3>
+                <p>
+                    Membuat script dan automasi.
+                </p>
+        </div>
+    </section>
+<!-- PROJECT SECTION -->
+<section id="projects">
+    <h2 class="title">Project Saya</h2>
+
+    <div class="project-wrapper">
+        <div class="projects">
+
+            <!-- PROJECT 1 -->
+            <div class="project-card" onclick="openDynamicModal(this)" 
+                data-title="Website Toko Online"
+                data-images="Project/Eccomerce Micko.png,Project/Mikopedia.png">
+                <img src="Project/Eccomerce Micko.png" alt="Project">
+                <div class="content">
+                    <h3>Website Toko Online</h3>
+                    <p>Website e-commerce sederhana menggunakan PHP dan MySQL.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 2 -->
+            <div class="project-card" onclick="openDynamicModal(this)" 
+                data-title="Website Portfolio"
+                data-images="Project/Menu.png,Project/Payment.png,Project/Berhasil.png">
+                <img src="Project/eccomerce Rpl.png" alt="Project">
+                <div class="content">
+                    <h3>Website Portfolio</h3>
+                    <p>Website portfolio modern menggunakan HTML, CSS, dan JavaScript.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 3 -->
+            <div class="project-card" onclick="openDynamicModal(this)" 
+                data-title="Aplikasi Kasir"
+                data-images="Project/Pin.png,Project/saldo.png">
+                <img src="Project/Home.png" alt="Project">
+                <div class="content">
+                    <h3>Aplikasi Kasir</h3>
+                    <p>Aplikasi kasir sederhana untuk sekolah.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 4 -->
+            <div class="project-card" onclick="openDynamicModal(this)" 
+                data-title="Website Cek Kelulusan"
+                data-images="Project/Cek Kelulusan.png">
+                <img src="Project/Cek Kelulusan.png" alt="Project">
+                <div class="content">
+                    <h3>Website Cek Kelulusan</h3>
+                    <p>Website untuk mengecek kelulusan siswa menggunakan PHP.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 5 -->
+            <div class="project-card" onclick="openDynamicModal(this)" 
+                data-title="Website Data Kendaraan"
+                data-images="Project/data kendaraan.png">
+                <img src="Project/data kendaraan.png" alt="Project">
+                <div class="content">
+                    <h3>Website Data Kendaraan</h3>
+                    <p>Website untuk mengelola data kendaraan menggunakan HTML, CSS, dan JavaScript.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 6 -->
+            <div class="project-card" onclick="openDynamicModal(this)" 
+                data-title="Project Enam"
+                data-images="Project/Data Nilai Siswa.png">
+                <img src="Project/Data Nilai Siswa.png" alt="Project">
+                <div class="content">
+                    <h3>Project Enam</h3>
+                    <p>Deskripsi singkat proyek keenam kamu di sini.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 7 -->
+            <div class="project-card" onclick="openDynamicModal(this)" 
+                data-title="Project Tujuh"
+                data-images="Project/Form Biodata.png">
+                <img src="Project/Form Biodata.png" alt="Project">
+                <div class="content">
+                    <h3>Project Tujuh</h3>
+                    <p>Deskripsi singkat proyek ketujuh kamu di sini.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 8 -->
+            <div class="project-card" onclick="openDynamicModal(this)" 
+                data-title="Project Delapan"
+                data-images="Project/Kalkulator Sederhana.png">
+                <img src="Project/Kalkulator Sederhana.png" alt="Project">
+                <div class="content">
+                    <h3>Project Delapan</h3>
+                    <p>Deskripsi singkat proyek kedelapan kamu di sini.</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 9 -->
+            <div class="project-card" onclick="openDynamicModal(this)" 
+                data-title="Project Sembilan"
+                data-images="Project/Katalog Produk 1.png">
+                <img src="Project/Katalog Produk 1.png" alt="Project">
+                <div class="content">
+                    <h3>Project Sembilan</h3>
+                    <p>Deskripsi singkat proyek kesembilan kamu di sini.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- HANYA BUTUH SATU STRUKTUR MODAL UNTUK SEMUA PROYEK -->
+<div class="modal" id="globalProjectModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeDynamicModal()">&times;</span>
+        
+        <button class="prev" onclick="changeDynamicSlide(-1)">❮</button>
+        
+        <div class="modal-slider" id="dynamicSliderContainer">
+            <!-- Gambar beranak akan disuntikkan secara otomatis oleh JavaScript di sini -->
+        </div>
+        
+        <button class="next" onclick="changeDynamicSlide(1)">❯</button>
+    </div>
+</div>
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="contact-header">
+            <h2 class="title">
+                Contact Me
+            </h2>
+            <p>
+                Mari terhubung dan bekerja sama bersama saya
+            </p>
+        </div>
+        <div class="contact-container">
+            <a href="https://wa.me/6287806753341"
+            target="_blank"
+            class="contact-card whatsapp">
+                <div class="icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <h3>WhatsApp</h3>
+                <p>
+                    Chat langsung dengan saya
+                </p>
+            </a>
+            
+            <a href="https://instagram.com/komik_aj4"
+            target="_blank"
+            class="contact-card instagram">
+                <div class="icon">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <h3>Instagram</h3>
+                <p>
+                    Lihat aktivitas & desain saya
+                </p>
+            </a>
+            
+            <a href="https://github.com/Micko751"
+            target="_blank"
+            class="contact-card github">
+                <div class="icon">
+                    <i class="fab fa-github"></i>
+                </div>
+                <h3>GitHub</h3>
+                <p>
+                    Lihat project dan source code
+                </p>
+            </a>
+            
+            <a href="mailto:mickoputra57@gmail.com"
+            class="contact-card gmail">
+                <div class="icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Gmail</h3>
+                <p>
+                    Hubungi saya lewat email
+                </p>
+            </a>
+            
+            <a href="https://www.linkedin.com/in/micko-putra-tanabi-5b9791405?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            target="_blank"
+            class="contact-card linkedin">
+                <div class="icon">
+                    <i class="fab fa-linkedin-in"></i>
+                </div>
+                <h3>LinkedIn</h3>
+                <p>
+                    Lihat profil profesional saya
+                </p>
+            </a>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 Portofolio Micko putra Tanabi | All rights reserved. 
+        </p>
+    </footer>
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
